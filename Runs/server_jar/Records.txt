@@ -1,0 +1,22 @@
+User: parovskiyvanka; Difficulty: Easy; Solved: true; Time: 00:08
+User: parovsky1; Difficulty: Normal; Solved: true; Time: 00:14
+User: unknown; Difficulty: Normal; Solved: true; Time: 00:03
+User: tati; Difficulty: Normal; Solved: true; Time: 08:04
+User: unknown; Difficulty: Easy; Solved: true; Time: 00:09
+User: blah blah; Difficulty: Easy; Solved: false; Time: 00:01
+User: unknown; Difficulty: Easy; Solved: false; Time: 00:05
+User: luba; Difficulty: Normal; Solved: false; Time: 00:54
+User: unknown; Difficulty: Easy; Solved: false; Time: 00:09
+User: unknown; Difficulty: Easy; Solved: false; Time: 00:05
+User: unknown; Difficulty: Easy; Solved: false; Time: 00:48
+User: Unknown; Difficulty: Hard; Solved: false; Time: 00:55
+User: luba; Difficulty: Easy; Solved: true; Time: 02:52
+User: Unknown; Difficulty: Hard; Solved: false; Time: 00:16
+User: Unknown; Difficulty: Normal; Solved: false; Time: 00:33
+User: Unknown; Difficulty: Hard; Solved: false; Time: 00:17
+User: Unknown; Difficulty: Normal; Solved: false; Time: 00:09
+User: Unknown; Difficulty: Normal; Solved: false; Time: 00:07
+User: Unknown; Difficulty: Normal; Solved: false; Time: 00:03
+User: Unknown; Difficulty: Normal; Solved: false; Time: 00:28
+User: гигоггигр; Difficulty: Easy; Solved: false; Time: 00:52
+User: Unknown; Difficulty: Normal; Solved: false; Time: 00:55

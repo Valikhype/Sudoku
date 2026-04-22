@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="gridButton">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/gridButton.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
